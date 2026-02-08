@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="extern/css/all.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="extern/bootstrap.min.css">
+  <script src="extern/jquery-3.5.1.min.js"></script>
+</head>
+<body>
+
+  <div class="top-buttons">
+    <button type="button" class="icon-btn" data-toggle="modal" data-target="#myModal" aria-label="Settings">
+      <i class="fas fa-cog"></i>
+    </button>
+  </div>
+  <div class="modal fade" id="myModal" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+      <div class="modal-content modal-modern">
+        <div class="modal-header modal-modern-header">
+          <h4 class="modal-title" id="myModalLabel">Settings</h4>
+          <button type="button" class="close modal-close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+        </div>
+        <div class="modal-body modal-modern-body">
+          <div class="form-group">
+            <label for="keywordSelect">Keywords</label>
+            <select multiple class="form-control form-control-modern" id="keywordSelect"></select>
+            <button type="button" class="btn btn-modern btn-modern-outline" id="removeButton">Remove selected</button>
+          </div>
+          <div class="form-group form-group-inline">
+            <input type="text" class="form-control form-control-modern" id="addWord" placeholder="Add keyword…">
+            <button type="button" class="btn btn-modern" id="addButton">Add</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-container">
+    <div class="container">
+      <div id="news" class="cards"></div>
+    </div>
+  </div>
+  <script src="main.js"></script>
+  <script src="extern/popper.min.js"></script>
+  <script src="extern/bootstrap.min.js"></script>
+</body>
+</html>

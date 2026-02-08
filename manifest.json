@@ -1,0 +1,7 @@
+{
+  "name": "Niche",
+  "version": "1.0",
+  "manifest_version": 3,
+  "permissions": ["tabs", "<all_urls>", "storage", "https://api.worldnewsapi.com/*"],
+  "chrome_url_overrides": { "newtab": "hello.html" }
+}
